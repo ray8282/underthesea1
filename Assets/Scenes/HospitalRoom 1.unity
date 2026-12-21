@@ -330,10 +330,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uC774\uC81C \uC548\uBD10\uB3C4 \uB428 \u3145\u3131"
+  - text: "...\uC774\uC81C \uBCFC \uD544\uC694 \uC5C6\uACA0\uC9C0."
     cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
+    characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
+    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
@@ -351,9 +351,9 @@ CircleCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.073159605}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.32369378
 --- !u!61 &409056589
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -367,7 +367,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0041573048, y: -0.18715969}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -378,7 +378,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1, y: 0.5}
+  m_Size: {x: 2.1889548, y: 0.7217855}
   m_EdgeRadius: 0
 --- !u!212 &409056590
 SpriteRenderer:
@@ -1060,15 +1060,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uC640\uC0CC\uC988\uC544\uC2DC\uB294\uAD6C\uB098"
+  - text: "\uC9C0\uAE08\uC740 \uC774\uB7F0 \uB370\uC5D0 \uD55C\uB208\uD314\uACE0
+      \uC788\uC744 \uC2DC\uAC04\uC774 \uC5C6\uB2E4."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
-    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uC9C4\uC9DC\uAC81\uB098\uC5B4\uB835\uC2B5\uB2C8\uB2E4"
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
     showDialogueBox: 1
@@ -1089,7 +1084,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.12
 --- !u!61 &605427159
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1553,21 +1548,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uCE68\uAD6C\uAC00 \uD750\uD2B8\uB7EC\uC838 \uC788\uB2E4."
+  - text: "\uC9C0\uAE08\uC740 \uC774\uB7F0 \uB370\uC5D0 \uD55C\uB208\uD314\uACE0
+      \uC788\uC744 \uC2DC\uAC04\uC774 \uC5C6\uB2E4."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uB204\uAD70\uAC00\uAC00 \uBA38\uBB34\uB974\uB2E4 \uB5A0\uB09C \uD754\uC801\uAC19\uB2E4."
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uB098\uB9D0\uACE0 \uC0AC\uB78C\uC774 \uC787\uB2E4\uACE0"
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
     nameplateSprite: {fileID: 0}
     soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
     showDialogueBox: 1
@@ -1588,7 +1572,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.12
 --- !u!61 &725790397
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2392,15 +2376,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "....\uC774\uBE68?"
+  - text: "\uC9C0\uAE08\uC740 \uC774\uB7F0 \uB370\uC5D0 \uD55C\uB208\uD314\uACE0
+      \uC788\uC744 \uC2DC\uAC04\uC774 \uC5C6\uB2E4."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: 8a58cd5bff177b549ae2b028c5495f5c, type: 3}
-    nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uC544 \uC9D1\uAC00\uACE0\uC2F6\uB2E4..."
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: c1fdbf8f50941bf4c845234ad1a8417b, type: 3}
     nameplateSprite: {fileID: 0}
     soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
     showDialogueBox: 1
@@ -2421,7 +2400,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.12
 --- !u!61 &1228793009
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3295,15 +3274,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uC6B0\uC640 \uC218\uC220\uB3C4\uAD6C\uB2E4"
+  - text: "\uC9C0\uAE08\uC740 \uC774\uB7F0 \uB370\uC5D0 \uD55C\uB208\uD314\uACE0
+      \uC788\uC744 \uC2DC\uAC04\uC774 \uC5C6\uB2E4."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
-    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uD558\uB098 \uC7C1\uC5EC\uB46C\uC57C\uC9C0"
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
     showDialogueBox: 1
@@ -3324,7 +3298,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.12
 --- !u!61 &1595337539
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3565,9 +3539,9 @@ CircleCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.046592467}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.153598
 --- !u!114 &1656541703
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3586,7 +3560,7 @@ MonoBehaviour:
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
   blinkInterval: 0.12
-  nextSceneName: Hallway
+  nextSceneName: Hallway_bunny
   passwordUI: {fileID: 640581829}
   passwordDigitTexts:
   - {fileID: 1823085532}
@@ -3629,15 +3603,9 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uC790 \uCD94\uACA9\uC804 \uB4DC\uAC00\uC790"
+  - text: "\uADF8\uB7FC \uB2E4\uC2DC \uB098\uAC00\uBCFC\uAE4C."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: c10ef5cb52f1189448cab3342562ecdd, type: 3}
-    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
-    showDialogueBox: 1
-  - text: "\u3160\u3160\u3160"
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: c1fdbf8f50941bf4c845234ad1a8417b, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
@@ -3656,7 +3624,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.006413698, y: 0.08016968}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3667,7 +3635,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 2.68, y: 0.57}
+  m_Size: {x: 2.0899506, y: 0.40966058}
   m_EdgeRadius: 0
 --- !u!1 &1666583152
 GameObject:
@@ -3850,13 +3818,13 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\u3145\u3142 \uBB50\uC5EC"
+  - text: ....!!
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 0}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  - text: "\uB2E4\uC2DC \uB098\uAC00\uBCF4\uC790"
+  - text: "\uB2E4\uC2DC \uB098\uAC00\uBCF4\uC790."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
@@ -3936,16 +3904,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uCE68\uB300\uC5D0 \uC5BC\uB8E9\uB35C\uB8E9\uD55C \uD54F\uC790\uAD6D\uC774
-      \uBB3B\uC5B4\uC788\uB2E4."
+  - text: "\uC9C0\uAE08\uC740 \uC774\uB7F0 \uB370\uC5D0 \uD55C\uB208\uD314\uACE0
+      \uC788\uC744 \uC2DC\uAC04\uC774 \uC5C6\uB2E4."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
-    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uC544 \uC5D0\uBC18\uB370"
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: 8a58cd5bff177b549ae2b028c5495f5c, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
     showDialogueBox: 1
@@ -3966,7 +3928,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.12
 --- !u!61 &1763208040
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4383,15 +4345,10 @@ MonoBehaviour:
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 722553876}
   dialogueLines:
-  - text: "\uB0B4\uAC00 \uC77C\uC5B4\uB0AC\uB358 \uCE68\uB300\uB2E4."
+  - text: "\uC9C0\uAE08\uC740 \uC774\uB7F0 \uB370\uC5D0 \uD55C\uB208\uD314\uACE0
+      \uC788\uC744 \uC2DC\uAC04\uC774 \uC5C6\uB2E4."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
-    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
-    showDialogueBox: 1
-  - text: "\uC544 \uC9D1\uAC00\uACE0\uC2F6\uB2E4"
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 21300000, guid: c1fdbf8f50941bf4c845234ad1a8417b, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
     showDialogueBox: 1
@@ -4412,7 +4369,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.32
+  m_Radius: 0.12
 --- !u!61 &1942286284
 BoxCollider2D:
   m_ObjectHideFlags: 0
