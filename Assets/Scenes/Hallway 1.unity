@@ -305,6 +305,50 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 14
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &341365463
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 341365465}
+  - component: {fileID: 341365464}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &341365464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341365463}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4d332d982db6d94cb4f6f691de6f0c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  backgroundMusic: {fileID: 8300000, guid: e3b0f0cd16660f342aece1d4683f85d4, type: 3}
+--- !u!4 &341365465
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341365463}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 46.635258, y: 7.724859, z: -207.60323}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 26
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &391468274
 GameObject:
   m_ObjectHideFlags: 0
@@ -726,6 +770,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -753,9 +798,9 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 2021724438}
   characterFadeDuration: 0.15
 --- !u!114 &546586649
 MonoBehaviour:
@@ -941,6 +986,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -968,9 +1014,9 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 2021724438}
   characterFadeDuration: 0.15
 --- !u!114 &594175365
 MonoBehaviour:
@@ -1854,7 +1900,7 @@ RectTransform:
   m_GameObject: {fileID: 935935779}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 97.68413, y: 103.62, z: 81.58683}
+  m_LocalScale: {x: 144.08409, y: 155.43001, z: 81.58683}
   m_Children: []
   m_Father: {fileID: 502329104}
   m_RootOrder: 3
@@ -2394,6 +2440,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -2421,16 +2468,16 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: 8a58cd5bff177b549ae2b028c5495f5c, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   - text: "\uC544... \uC544\uB2C8\uC57C, \uC77C\uB2E8 \uC5F4\uC1E0\uBD80\uD130 \uCC3E\uACE0
       \uC0DD\uAC01\uD558\uC790."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: c1fdbf8f50941bf4c845234ad1a8417b, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 2021724438}
   characterFadeDuration: 0.15
 --- !u!61 &1415999505
 BoxCollider2D:
@@ -3045,6 +3092,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -3062,8 +3110,8 @@ MonoBehaviour:
   afterPasswordLines: []
   dialoguePanel: {fileID: 196100601}
   dialogueText: {fileID: 1969045658}
-  cgObject: {fileID: 863758695}
-  cgImage: {fileID: 863758697}
+  cgObject: {fileID: 935935779}
+  cgImage: {fileID: 935935781}
   black: {fileID: 1943937399}
   characterImage: {fileID: 569051484}
   nameplateImage: {fileID: 2047068211}
@@ -3072,9 +3120,15 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: c10ef5cb52f1189448cab3342562ecdd, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  - text: .......
+    cgSprite: {fileID: 21300000, guid: 3110d1339e485db4c9be38e8c952ff65, type: 3}
+    characterSprite: {fileID: 0}
+    nameplateSprite: {fileID: 0}
+    soundEffect: {fileID: 8300000, guid: 2708fcf7aa86a854bb1924c9e0f49452, type: 3}
+    showDialogueBox: 1
+  audioSource: {fileID: 2021724438}
   characterFadeDuration: 0.15
 --- !u!114 &1539876978
 MonoBehaviour:
@@ -3840,6 +3894,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -3870,7 +3925,7 @@ MonoBehaviour:
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 2021724438}
   characterFadeDuration: 0.15
 --- !u!58 &1862620749
 CircleCollider2D:
@@ -4268,6 +4323,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2021724437}
   - component: {fileID: 2021724436}
+  - component: {fileID: 2021724438}
   m_Layer: 0
   m_Name: SceneStartEvent
   m_TagString: Untagged
@@ -4289,6 +4345,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 1
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -4341,6 +4398,102 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 25
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &2021724438
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021724435}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &2038913943
 GameObject:
   m_ObjectHideFlags: 0
@@ -4696,6 +4849,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -4723,9 +4877,9 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 2021724438}
   characterFadeDuration: 0.15
 --- !u!114 &2112797207
 MonoBehaviour:

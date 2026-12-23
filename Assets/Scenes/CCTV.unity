@@ -526,6 +526,133 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &540360053
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 540360055}
+  - component: {fileID: 540360054}
+  m_Layer: 0
+  m_Name: Password_pressure (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &540360054
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 540360053}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.91
+  m_Pitch: 0.66
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 256
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0.648
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &540360055
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 540360053}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.42321193, y: -0.9636252, z: -0.7990532}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 17
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &569051482
 GameObject:
   m_ObjectHideFlags: 0
@@ -1140,14 +1267,14 @@ RectTransform:
   m_GameObject: {fileID: 863758695}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 204.85126, y: 204.85126, z: 204.85126}
+  m_LocalScale: {x: 216.46283, y: 206.99257, z: 204.85126}
   m_Children: []
   m_Father: {fileID: 502329104}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -15.594, y: 104}
+  m_AnchoredPosition: {x: -15.594, y: 128}
   m_SizeDelta: {x: 3.2682204, y: 2.390531}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &863758697
@@ -1169,7 +1296,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 795bca1d5ebe50041ad273d8c24c7ab2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 85285b1d8afae5b409a60fbfafb66468, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1214,14 +1341,14 @@ RectTransform:
   m_GameObject: {fileID: 935935779}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 97.68413, y: 103.62, z: 81.58683}
+  m_LocalScale: {x: 100.25749, y: 102.102, z: 81.58683}
   m_Children: []
   m_Father: {fileID: 502329104}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7.228, y: 21}
+  m_AnchoredPosition: {x: 7.228, y: 13}
   m_SizeDelta: {x: 12.270046, y: 8.118667}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &935935781
@@ -1512,6 +1639,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -1545,7 +1674,7 @@ MonoBehaviour:
     cgSprite: {fileID: 21300000, guid: 2fbebc123994d2442aa3c4a0ea738425, type: 3}
     characterSprite: {fileID: 0}
     nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+    soundEffect: {fileID: 8300000, guid: 90bf4d1bdce6c3846a54cf9db8b905a1, type: 3}
     showDialogueBox: 1
   - text: "\uC544\uAE4C\uCC98\uB7FC \uD3B8\uC9C0 \uC18D \uAE00\uC790\uB97C \uC798
       \uC0B4\uD3B4\uBCF4\uBA74 \uB2F5\uC774 \uBCF4\uC77C \uAC83 \uAC19\uC544."
@@ -1554,7 +1683,7 @@ MonoBehaviour:
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1169299456}
   characterFadeDuration: 0.15
 --- !u!58 &1081308350
 CircleCollider2D:
@@ -1693,6 +1822,7 @@ GameObject:
   - component: {fileID: 1169299454}
   - component: {fileID: 1169299453}
   - component: {fileID: 1169299455}
+  - component: {fileID: 1169299456}
   m_Layer: 0
   m_Name: drawer (1)
   m_TagString: Untagged
@@ -1804,11 +1934,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 1
   startOnSceneLoad: 0
-  passwordAudioSource: {fileID: 0}
-  numberKeySE: {fileID: 0}
-  completeSE: {fileID: 0}
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
+  passwordAudioSource: {fileID: 1036104254}
+  numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
+  completeSE: {fileID: 8300000, guid: 72836def998dc004594fd1fd06c23045, type: 3}
   blinkInterval: 0.12
-  nextSceneName: 
+  nextSceneName: Hallway
   passwordUI: {fileID: 640581829}
   passwordDigitTexts:
   - {fileID: 1823085532}
@@ -1817,47 +1949,48 @@ MonoBehaviour:
   - {fileID: 1511748174}
   cursorText: {fileID: 689213900}
   completeText: {fileID: 1231842136}
-  correctPassword: 1234
+  correctPassword: 9317
   afterPasswordLines:
-  - text: "\u3141"
+  - text: "\uC5EC, \uC5F4\uB838\uB2E4."
     cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 0}
-    showDialogueBox: 1
-  - text: 
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 0}
-    showDialogueBox: 1
-  dialoguePanel: {fileID: 196100601}
-  dialogueText: {fileID: 1969045658}
-  cgObject: {fileID: 935935779}
-  cgImage: {fileID: 935935781}
-  black: {fileID: 1943937399}
-  characterImage: {fileID: 569051484}
-  nameplateImage: {fileID: 1425660938}
-  dialogueLines:
-  - text: "\uC11C\uB78D\uC744 \uC5F4\uC5B4\uBCF4\uC558\uB2E4."
-    cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
+    characterSprite: {fileID: 21300000, guid: c10ef5cb52f1189448cab3342562ecdd, type: 3}
+    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  - text: "\uB610 \uD3B8\uC9C0\uAC00 \uC788\uB2E4."
-    cgSprite: {fileID: 21300000, guid: 2fbebc123994d2442aa3c4a0ea738425, type: 3}
+  - text: "\uC774\uAC8C \uADF8 \uC5F4\uC1E0\uC778\uAC00?"
+    cgSprite: {fileID: 21300000, guid: 85285b1d8afae5b409a60fbfafb66468, type: 3}
     characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
+    soundEffect: {fileID: 8300000, guid: dc157f9d7e4feeb42b0cbf9ccdd0536b, type: 3}
     showDialogueBox: 1
-  - text: "\uC5C4... \uC774\uAC8C\uBA38\uC9C0"
+  - text: "\uC88B\uC544, \uCC59\uACA8\uC11C \uB098\uAC00\uC790."
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  dialoguePanel: {fileID: 196100601}
+  dialogueText: {fileID: 1969045658}
+  cgObject: {fileID: 863758695}
+  cgImage: {fileID: 863758697}
+  black: {fileID: 1943937399}
+  characterImage: {fileID: 569051484}
+  nameplateImage: {fileID: 1425660938}
+  dialogueLines:
+  - text: "\uC11C\uB78D \uBB38\uACE0\uB9AC\uC5D0 \uC790\uBB3C\uC1E0\uAC00 \uAC78\uB824\uC788\uB2E4."
+    cgSprite: {fileID: 0}
+    characterSprite: {fileID: 0}
+    nameplateSprite: {fileID: 0}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+    showDialogueBox: 1
+  - text: "\uC5F4\uAE30 \uC704\uD574\uC11C\uB294 \uBE44\uBC00\uBC88\uD638\uB97C \uC785\uB825\uD574\uC57C
+      \uD560 \uAC83 \uAC19\uB2E4."
+    cgSprite: {fileID: 0}
+    characterSprite: {fileID: 0}
+    nameplateSprite: {fileID: 0}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+    showDialogueBox: 1
+  audioSource: {fileID: 1169299456}
   characterFadeDuration: 0.15
 --- !u!58 &1169299455
 CircleCollider2D:
@@ -1875,6 +2008,102 @@ CircleCollider2D:
   m_Offset: {x: -0.00000015929636, y: -0.037264995}
   serializedVersion: 2
   m_Radius: 0.809939
+--- !u!82 &1169299456
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1169299450}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1231842134
 GameObject:
   m_ObjectHideFlags: 0
@@ -2009,6 +2238,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1231842134}
   m_CullTransparentMesh: 0
+--- !u!1 &1297621191
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1297621193}
+  - component: {fileID: 1297621192}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1297621192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297621191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4d332d982db6d94cb4f6f691de6f0c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  backgroundMusic: {fileID: 8300000, guid: 74e8154ae40c3914aaddd5c63f1f98af, type: 3}
+--- !u!4 &1297621193
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297621191}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 46.635258, y: 7.724859, z: -207.60323}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 16
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1322983965
 GameObject:
   m_ObjectHideFlags: 0
@@ -2152,11 +2425,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 1036104254}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
   blinkInterval: 0.12
-  nextSceneName: Hallway
+  nextSceneName: 
   passwordUI: {fileID: 640581829}
   passwordDigitTexts:
   - {fileID: 1823085532}
@@ -2191,22 +2466,22 @@ MonoBehaviour:
   cgImage: {fileID: 863758697}
   black: {fileID: 1943937399}
   characterImage: {fileID: 569051484}
-  nameplateImage: {fileID: 0}
+  nameplateImage: {fileID: 1425660938}
   dialogueLines:
-  - text: "\uC5F4\uC1E0 \uC2DC\uC2A4\uD15C\uC740 \uC544\uC9C1 \uBBF8\uC644\uC131\uC778
-      \uBAA8\uC591\uC774\uB2E4..."
+  - text: "\uC544\uC9C1 \uC774 \uBC29 \uC548\uC744 \uC804\uBD80 \uB2E4 \uC0B4\uD3B4\uBCF4\uC9C0
+      \uBABB\uD588\uC5B4."
     cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
+    characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
+    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  - text: "\uC77C\uB2E8 \uB098\uAC00\uC790."
+  - text: "\uD2B9\uD788 \uC800 \uC11C\uB78D \uC548\uC774 \uC2E0\uACBD\uC4F0\uC774\uB294\uB370..."
     cgSprite: {fileID: 0}
-    characterSprite: {fileID: 0}
-    nameplateSprite: {fileID: 0}
+    characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
+    nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1169299456}
   characterFadeDuration: 0.15
 --- !u!61 &1393766304
 BoxCollider2D:
@@ -3297,7 +3572,7 @@ RectTransform:
   m_GameObject: {fileID: 1943937399}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 204.85126, y: 204.85126, z: 204.85126}
+  m_LocalScale: {x: 263.746, y: 233.01831, z: 204.85126}
   m_Children: []
   m_Father: {fileID: 502329104}
   m_RootOrder: 1

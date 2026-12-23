@@ -307,6 +307,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -458,7 +460,7 @@ AudioSource:
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
-  Loop: 1
+  Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -1037,6 +1039,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -1065,7 +1069,7 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15
@@ -1525,6 +1529,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -1553,7 +1559,7 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 0}
     nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15
@@ -2353,6 +2359,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -2381,7 +2389,7 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: 8a58cd5bff177b549ae2b028c5495f5c, type: 3}
     nameplateSprite: {fileID: 0}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15
@@ -3251,6 +3259,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -3279,7 +3289,7 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15
@@ -3556,6 +3566,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 1036104254}
   numberKeySE: {fileID: 8300000, guid: 954ac3dc4a3fa924889c1060b4109f6f, type: 3}
   completeSE: {fileID: 0}
@@ -3795,6 +3807,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 1
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -3829,6 +3843,12 @@ MonoBehaviour:
     characterSprite: {fileID: 21300000, guid: f8d1de0355695be4f8da9960c8b95187, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
     soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
+    showDialogueBox: 1
+  - text: "wasd+Shift\uD0A4\uB85C \uB2EC\uB9B4 \uC218 \uC788\uC2B5\uB2C8\uB2E4."
+    cgSprite: {fileID: 0}
+    characterSprite: {fileID: 0}
+    nameplateSprite: {fileID: 0}
+    soundEffect: {fileID: 8300000, guid: 72836def998dc004594fd1fd06c23045, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15
@@ -3881,6 +3901,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -3909,7 +3931,7 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15
@@ -4322,6 +4344,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   usePassword: 0
   startOnSceneLoad: 0
+  chaser: {fileID: 0}
+  chaser1: {fileID: 0}
   passwordAudioSource: {fileID: 0}
   numberKeySE: {fileID: 0}
   completeSE: {fileID: 0}
@@ -4350,7 +4374,7 @@ MonoBehaviour:
     cgSprite: {fileID: 0}
     characterSprite: {fileID: 21300000, guid: dccf37da7f7d3194296d26ade7a3433d, type: 3}
     nameplateSprite: {fileID: 21300000, guid: 09b4afc36e3ae7d4ab2afd70d4cb4913, type: 3}
-    soundEffect: {fileID: 8300000, guid: 2f5f4f72a4d09e248af704f7d5433565, type: 3}
+    soundEffect: {fileID: 8300000, guid: 0c6d38c9689169e46963099c1ad34d03, type: 3}
     showDialogueBox: 1
   audioSource: {fileID: 409056592}
   characterFadeDuration: 0.15

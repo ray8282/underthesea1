@@ -6,11 +6,11 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/HospitalRoom.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 1
     path: Assets/Scenes/Start.unity
     guid: 61cdb9db315ddff42b1e624e238fe4bd
+  - enabled: 1
+    path: Assets/Scenes/HospitalRoom.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
     path: Assets/Scenes/Credits.unity
     guid: cd8501c71b71ccf4d821c67eee0a9cc1
@@ -19,7 +19,7 @@ EditorBuildSettings:
     guid: 1b2752a020618c74a8e7adbe8a2c1467
   - enabled: 0
     path: 
-    guid: 69aaa1001cc69374f88554757cac98f5
+    guid: 00000000000000000000000000000000
   - enabled: 1
     path: Assets/Scenes/Lobby.unity
     guid: 485735b2baad49441ba58989e7103507
@@ -41,4 +41,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Lobby_ch.unity
     guid: 4e1640112bf9138489a2bf1fed003da2
+  - enabled: 1
+    path: Assets/Scenes/end.unity
+    guid: 32c7c5f963ddbf44d8bf1f620318233e
   m_configObjects: {}

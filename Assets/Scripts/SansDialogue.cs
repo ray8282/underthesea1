@@ -12,6 +12,9 @@ public class SansDialogue : MonoBehaviour
     [Header("Scene Start Event")]
     public bool startOnSceneLoad = false;
 
+    public Chaser chaser;
+    public Chaser1 chaser1;
+
     [Header("Password Sound")]
     public AudioSource passwordAudioSource;
     public AudioClip numberKeySE;
@@ -171,6 +174,19 @@ public class SansDialogue : MonoBehaviour
             return;
 
         isTalking = true;
+
+        // Chaser 몬스터 정지
+        if (chaser != null)
+        {
+            chaser.StopPermanently();
+        }
+
+        // Chaser1 몬스터 정지
+        if (chaser1 != null)
+        {
+            chaser1.StopPermanently();
+        }
+
         eventStarted = true;
         playingAfterPassword = false;
         currentLine = 0;

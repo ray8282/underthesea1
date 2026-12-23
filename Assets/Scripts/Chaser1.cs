@@ -11,8 +11,18 @@ public class Chaser1 : MonoBehaviour
     [Header("Dialogue Settings")]
     public GameObject dialoguePanel;
 
+    [Header("Footstep Sound")]
+    public AudioSource footstepSource;
+    public float footstepInterval = 1.2f;
+
+    [Header("Jumpscare Sound")]
+    public AudioSource jumpscareAudio;
+
+    private float footstepTimer = 0f;
+
     private bool triggered = false;
     private Animator animator;
+    private bool permanentlyStopped = false;
 
     void Start()
     {
@@ -27,32 +37,33 @@ public class Chaser1 : MonoBehaviour
 
     void Update()
     {
-        // 점프스케어가 발생한 경우
+        // 점프스케어 발생
         if (triggered)
         {
-            // Enter 키를 누르면 씬 재시작
             if (Input.GetKeyDown(KeyCode.Return))
             {
                 Time.timeScale = 1f;
 
-                SceneManager.LoadScene("Hallway_bunny");
+                SceneManager.LoadScene("HospitalRoom 1");
             }
 
             return;
         }
 
-        // 대화창이 열려 있으면 추격 정지
-        if (dialoguePanel != null && dialoguePanel.activeInHierarchy)
-        {
-            animator.speed = 0f;
-            return;
-        }
+        if (triggered || permanentlyStopped) return;
 
-        // 대화가 끝나면 애니메이션 재개
-        animator.speed = 1f;
-
-        // 오른쪽 이동
+        // 몬스터 이동
         transform.position += Vector3.right * speed * Time.deltaTime;
+
+        // 발소리 반복 재생
+        footstepTimer += Time.deltaTime;
+
+        if (footstepTimer >= footstepInterval)
+        {
+            footstepSource.PlayOneShot(footstepSource.clip);
+
+            footstepTimer = 0f;
+        }
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -63,9 +74,22 @@ public class Chaser1 : MonoBehaviour
 
             animator.speed = 0f;
 
+            // 점프스케어 이미지 출력
             jumpscareImage.SetActive(true);
+
+            // 점프스케어 효과음 재생
+            jumpscareAudio.Play();
 
             Time.timeScale = 0f;
         }
+    }
+
+    public void StopPermanently()
+    {
+        permanentlyStopped = true;
+
+        animator.speed = 0f;
+
+        footstepTimer = 0f;
     }
 }
